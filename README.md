@@ -15,11 +15,13 @@
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/KalyanOntipuli/DSA/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0209-minimum-size-subarray-sum](https://github.com/KalyanOntipuli/DSA/tree/master/0209-minimum-size-subarray-sum) |
 ## Array
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/KalyanOntipuli/DSA/tree/master/0001-two-sum) |
 | [0169-majority-element](https://github.com/KalyanOntipuli/DSA/tree/master/0169-majority-element) |
+| [0209-minimum-size-subarray-sum](https://github.com/KalyanOntipuli/DSA/tree/master/0209-minimum-size-subarray-sum) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -36,4 +38,12 @@
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/KalyanOntipuli/DSA/tree/master/0169-majority-element) |
+## Binary Search
+|  |
+| ------- |
+| [0209-minimum-size-subarray-sum](https://github.com/KalyanOntipuli/DSA/tree/master/0209-minimum-size-subarray-sum) |
+## Prefix Sum
+|  |
+| ------- |
+| [0209-minimum-size-subarray-sum](https://github.com/KalyanOntipuli/DSA/tree/master/0209-minimum-size-subarray-sum) |
 <!---LeetCode Topics End-->
