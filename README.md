@@ -11,6 +11,7 @@
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/KalyanOntipuli/DSA/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0005-longest-palindromic-substring](https://github.com/KalyanOntipuli/DSA/tree/master/0005-longest-palindromic-substring) |
 | [0125-valid-palindrome](https://github.com/KalyanOntipuli/DSA/tree/master/0125-valid-palindrome) |
 | [0344-reverse-string](https://github.com/KalyanOntipuli/DSA/tree/master/0344-reverse-string) |
 | [0680-valid-palindrome-ii](https://github.com/KalyanOntipuli/DSA/tree/master/0680-valid-palindrome-ii) |
@@ -52,6 +53,7 @@
 ## Two Pointers
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/KalyanOntipuli/DSA/tree/master/0005-longest-palindromic-substring) |
 | [0125-valid-palindrome](https://github.com/KalyanOntipuli/DSA/tree/master/0125-valid-palindrome) |
 | [0344-reverse-string](https://github.com/KalyanOntipuli/DSA/tree/master/0344-reverse-string) |
 | [0680-valid-palindrome-ii](https://github.com/KalyanOntipuli/DSA/tree/master/0680-valid-palindrome-ii) |
@@ -59,4 +61,12 @@
 |  |
 | ------- |
 | [0680-valid-palindrome-ii](https://github.com/KalyanOntipuli/DSA/tree/master/0680-valid-palindrome-ii) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0005-longest-palindromic-substring](https://github.com/KalyanOntipuli/DSA/tree/master/0005-longest-palindromic-substring) |
+## Manacher
+|  |
+| ------- |
+| [0005-longest-palindromic-substring](https://github.com/KalyanOntipuli/DSA/tree/master/0005-longest-palindromic-substring) |
 <!---LeetCode Topics End-->
