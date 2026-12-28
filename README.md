@@ -26,6 +26,7 @@
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/KalyanOntipuli/DSA/tree/master/0001-two-sum) |
+| [0136-single-number](https://github.com/KalyanOntipuli/DSA/tree/master/0136-single-number) |
 | [0169-majority-element](https://github.com/KalyanOntipuli/DSA/tree/master/0169-majority-element) |
 | [0209-minimum-size-subarray-sum](https://github.com/KalyanOntipuli/DSA/tree/master/0209-minimum-size-subarray-sum) |
 | [0268-missing-number](https://github.com/KalyanOntipuli/DSA/tree/master/0268-missing-number) |
@@ -86,6 +87,7 @@
 ## Bit Manipulation
 |  |
 | ------- |
+| [0136-single-number](https://github.com/KalyanOntipuli/DSA/tree/master/0136-single-number) |
 | [0231-power-of-two](https://github.com/KalyanOntipuli/DSA/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/KalyanOntipuli/DSA/tree/master/0268-missing-number) |
 ## Recursion
