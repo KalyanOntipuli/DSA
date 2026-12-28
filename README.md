@@ -27,6 +27,7 @@
 | [0001-two-sum](https://github.com/KalyanOntipuli/DSA/tree/master/0001-two-sum) |
 | [0169-majority-element](https://github.com/KalyanOntipuli/DSA/tree/master/0169-majority-element) |
 | [0209-minimum-size-subarray-sum](https://github.com/KalyanOntipuli/DSA/tree/master/0209-minimum-size-subarray-sum) |
+| [0704-binary-search](https://github.com/KalyanOntipuli/DSA/tree/master/0704-binary-search) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -47,6 +48,7 @@
 |  |
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/KalyanOntipuli/DSA/tree/master/0209-minimum-size-subarray-sum) |
+| [0704-binary-search](https://github.com/KalyanOntipuli/DSA/tree/master/0704-binary-search) |
 ## Prefix Sum
 |  |
 | ------- |
