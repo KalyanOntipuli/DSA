@@ -7,6 +7,7 @@
 | [0001-two-sum](https://github.com/KalyanOntipuli/DSA/tree/master/0001-two-sum) |
 | [0003-longest-substring-without-repeating-characters](https://github.com/KalyanOntipuli/DSA/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0169-majority-element](https://github.com/KalyanOntipuli/DSA/tree/master/0169-majority-element) |
+| [0268-missing-number](https://github.com/KalyanOntipuli/DSA/tree/master/0268-missing-number) |
 ## String
 |  |
 | ------- |
@@ -27,6 +28,7 @@
 | [0001-two-sum](https://github.com/KalyanOntipuli/DSA/tree/master/0001-two-sum) |
 | [0169-majority-element](https://github.com/KalyanOntipuli/DSA/tree/master/0169-majority-element) |
 | [0209-minimum-size-subarray-sum](https://github.com/KalyanOntipuli/DSA/tree/master/0209-minimum-size-subarray-sum) |
+| [0268-missing-number](https://github.com/KalyanOntipuli/DSA/tree/master/0268-missing-number) |
 | [0704-binary-search](https://github.com/KalyanOntipuli/DSA/tree/master/0704-binary-search) |
 ## Divide and Conquer
 |  |
@@ -36,6 +38,7 @@
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/KalyanOntipuli/DSA/tree/master/0169-majority-element) |
+| [0268-missing-number](https://github.com/KalyanOntipuli/DSA/tree/master/0268-missing-number) |
 ## Counting
 |  |
 | ------- |
@@ -48,6 +51,7 @@
 |  |
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/KalyanOntipuli/DSA/tree/master/0209-minimum-size-subarray-sum) |
+| [0268-missing-number](https://github.com/KalyanOntipuli/DSA/tree/master/0268-missing-number) |
 | [0704-binary-search](https://github.com/KalyanOntipuli/DSA/tree/master/0704-binary-search) |
 ## Prefix Sum
 |  |
@@ -74,4 +78,12 @@
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/KalyanOntipuli/DSA/tree/master/0005-longest-palindromic-substring) |
+## Math
+|  |
+| ------- |
+| [0268-missing-number](https://github.com/KalyanOntipuli/DSA/tree/master/0268-missing-number) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0268-missing-number](https://github.com/KalyanOntipuli/DSA/tree/master/0268-missing-number) |
 <!---LeetCode Topics End-->
