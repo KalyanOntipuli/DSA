@@ -31,6 +31,7 @@
 | [0209-minimum-size-subarray-sum](https://github.com/KalyanOntipuli/DSA/tree/master/0209-minimum-size-subarray-sum) |
 | [0268-missing-number](https://github.com/KalyanOntipuli/DSA/tree/master/0268-missing-number) |
 | [0704-binary-search](https://github.com/KalyanOntipuli/DSA/tree/master/0704-binary-search) |
+| [0724-find-pivot-index](https://github.com/KalyanOntipuli/DSA/tree/master/0724-find-pivot-index) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -58,6 +59,7 @@
 |  |
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/KalyanOntipuli/DSA/tree/master/0209-minimum-size-subarray-sum) |
+| [0724-find-pivot-index](https://github.com/KalyanOntipuli/DSA/tree/master/0724-find-pivot-index) |
 ## Two Pointers
 |  |
 | ------- |
