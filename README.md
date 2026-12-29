@@ -52,6 +52,7 @@
 ## Binary Search
 |  |
 | ------- |
+| [0069-sqrtx](https://github.com/KalyanOntipuli/DSA/tree/master/0069-sqrtx) |
 | [0209-minimum-size-subarray-sum](https://github.com/KalyanOntipuli/DSA/tree/master/0209-minimum-size-subarray-sum) |
 | [0268-missing-number](https://github.com/KalyanOntipuli/DSA/tree/master/0268-missing-number) |
 | [0704-binary-search](https://github.com/KalyanOntipuli/DSA/tree/master/0704-binary-search) |
@@ -84,6 +85,7 @@
 ## Math
 |  |
 | ------- |
+| [0069-sqrtx](https://github.com/KalyanOntipuli/DSA/tree/master/0069-sqrtx) |
 | [0231-power-of-two](https://github.com/KalyanOntipuli/DSA/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/KalyanOntipuli/DSA/tree/master/0268-missing-number) |
 ## Bit Manipulation
@@ -96,4 +98,8 @@
 |  |
 | ------- |
 | [0231-power-of-two](https://github.com/KalyanOntipuli/DSA/tree/master/0231-power-of-two) |
+## Newton's Method
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/KalyanOntipuli/DSA/tree/master/0069-sqrtx) |
 <!---LeetCode Topics End-->
