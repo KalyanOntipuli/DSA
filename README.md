@@ -13,6 +13,7 @@
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/KalyanOntipuli/DSA/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0005-longest-palindromic-substring](https://github.com/KalyanOntipuli/DSA/tree/master/0005-longest-palindromic-substring) |
+| [0020-valid-parentheses](https://github.com/KalyanOntipuli/DSA/tree/master/0020-valid-parentheses) |
 | [0125-valid-palindrome](https://github.com/KalyanOntipuli/DSA/tree/master/0125-valid-palindrome) |
 | [0344-reverse-string](https://github.com/KalyanOntipuli/DSA/tree/master/0344-reverse-string) |
 | [0647-palindromic-substrings](https://github.com/KalyanOntipuli/DSA/tree/master/0647-palindromic-substrings) |
@@ -104,4 +105,12 @@
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/KalyanOntipuli/DSA/tree/master/0069-sqrtx) |
+## Stack
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/KalyanOntipuli/DSA/tree/master/0020-valid-parentheses) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/KalyanOntipuli/DSA/tree/master/0020-valid-parentheses) |
 <!---LeetCode Topics End-->
