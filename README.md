@@ -26,6 +26,7 @@
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/KalyanOntipuli/DSA/tree/master/0001-two-sum) |
+| [0035-search-insert-position](https://github.com/KalyanOntipuli/DSA/tree/master/0035-search-insert-position) |
 | [0136-single-number](https://github.com/KalyanOntipuli/DSA/tree/master/0136-single-number) |
 | [0169-majority-element](https://github.com/KalyanOntipuli/DSA/tree/master/0169-majority-element) |
 | [0209-minimum-size-subarray-sum](https://github.com/KalyanOntipuli/DSA/tree/master/0209-minimum-size-subarray-sum) |
@@ -52,6 +53,7 @@
 ## Binary Search
 |  |
 | ------- |
+| [0035-search-insert-position](https://github.com/KalyanOntipuli/DSA/tree/master/0035-search-insert-position) |
 | [0069-sqrtx](https://github.com/KalyanOntipuli/DSA/tree/master/0069-sqrtx) |
 | [0209-minimum-size-subarray-sum](https://github.com/KalyanOntipuli/DSA/tree/master/0209-minimum-size-subarray-sum) |
 | [0268-missing-number](https://github.com/KalyanOntipuli/DSA/tree/master/0268-missing-number) |
