@@ -19,6 +19,7 @@
 | [0344-reverse-string](https://github.com/KalyanOntipuli/DSA/tree/master/0344-reverse-string) |
 | [0647-palindromic-substrings](https://github.com/KalyanOntipuli/DSA/tree/master/0647-palindromic-substrings) |
 | [0680-valid-palindrome-ii](https://github.com/KalyanOntipuli/DSA/tree/master/0680-valid-palindrome-ii) |
+| [0844-backspace-string-compare](https://github.com/KalyanOntipuli/DSA/tree/master/0844-backspace-string-compare) |
 ## Sliding Window
 |  |
 | ------- |
@@ -76,6 +77,7 @@
 | [0344-reverse-string](https://github.com/KalyanOntipuli/DSA/tree/master/0344-reverse-string) |
 | [0647-palindromic-substrings](https://github.com/KalyanOntipuli/DSA/tree/master/0647-palindromic-substrings) |
 | [0680-valid-palindrome-ii](https://github.com/KalyanOntipuli/DSA/tree/master/0680-valid-palindrome-ii) |
+| [0844-backspace-string-compare](https://github.com/KalyanOntipuli/DSA/tree/master/0844-backspace-string-compare) |
 ## Greedy
 |  |
 | ------- |
@@ -115,6 +117,7 @@
 | ------- |
 | [0020-valid-parentheses](https://github.com/KalyanOntipuli/DSA/tree/master/0020-valid-parentheses) |
 | [0496-next-greater-element-i](https://github.com/KalyanOntipuli/DSA/tree/master/0496-next-greater-element-i) |
+| [0844-backspace-string-compare](https://github.com/KalyanOntipuli/DSA/tree/master/0844-backspace-string-compare) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -123,4 +126,8 @@
 |  |
 | ------- |
 | [0496-next-greater-element-i](https://github.com/KalyanOntipuli/DSA/tree/master/0496-next-greater-element-i) |
+## Simulation
+|  |
+| ------- |
+| [0844-backspace-string-compare](https://github.com/KalyanOntipuli/DSA/tree/master/0844-backspace-string-compare) |
 <!---LeetCode Topics End-->
