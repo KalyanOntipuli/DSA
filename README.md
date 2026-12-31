@@ -30,6 +30,7 @@
 | [0035-search-insert-position](https://github.com/KalyanOntipuli/DSA/tree/master/0035-search-insert-position) |
 | [0136-single-number](https://github.com/KalyanOntipuli/DSA/tree/master/0136-single-number) |
 | [0169-majority-element](https://github.com/KalyanOntipuli/DSA/tree/master/0169-majority-element) |
+| [0189-rotate-array](https://github.com/KalyanOntipuli/DSA/tree/master/0189-rotate-array) |
 | [0209-minimum-size-subarray-sum](https://github.com/KalyanOntipuli/DSA/tree/master/0209-minimum-size-subarray-sum) |
 | [0268-missing-number](https://github.com/KalyanOntipuli/DSA/tree/master/0268-missing-number) |
 | [0704-binary-search](https://github.com/KalyanOntipuli/DSA/tree/master/0704-binary-search) |
@@ -69,6 +70,7 @@
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/KalyanOntipuli/DSA/tree/master/0005-longest-palindromic-substring) |
 | [0125-valid-palindrome](https://github.com/KalyanOntipuli/DSA/tree/master/0125-valid-palindrome) |
+| [0189-rotate-array](https://github.com/KalyanOntipuli/DSA/tree/master/0189-rotate-array) |
 | [0344-reverse-string](https://github.com/KalyanOntipuli/DSA/tree/master/0344-reverse-string) |
 | [0647-palindromic-substrings](https://github.com/KalyanOntipuli/DSA/tree/master/0647-palindromic-substrings) |
 | [0680-valid-palindrome-ii](https://github.com/KalyanOntipuli/DSA/tree/master/0680-valid-palindrome-ii) |
@@ -89,6 +91,7 @@
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/KalyanOntipuli/DSA/tree/master/0069-sqrtx) |
+| [0189-rotate-array](https://github.com/KalyanOntipuli/DSA/tree/master/0189-rotate-array) |
 | [0231-power-of-two](https://github.com/KalyanOntipuli/DSA/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/KalyanOntipuli/DSA/tree/master/0268-missing-number) |
 ## Bit Manipulation
