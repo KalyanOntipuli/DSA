@@ -8,6 +8,7 @@
 | [0003-longest-substring-without-repeating-characters](https://github.com/KalyanOntipuli/DSA/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0169-majority-element](https://github.com/KalyanOntipuli/DSA/tree/master/0169-majority-element) |
 | [0268-missing-number](https://github.com/KalyanOntipuli/DSA/tree/master/0268-missing-number) |
+| [0496-next-greater-element-i](https://github.com/KalyanOntipuli/DSA/tree/master/0496-next-greater-element-i) |
 ## String
 |  |
 | ------- |
@@ -33,6 +34,7 @@
 | [0189-rotate-array](https://github.com/KalyanOntipuli/DSA/tree/master/0189-rotate-array) |
 | [0209-minimum-size-subarray-sum](https://github.com/KalyanOntipuli/DSA/tree/master/0209-minimum-size-subarray-sum) |
 | [0268-missing-number](https://github.com/KalyanOntipuli/DSA/tree/master/0268-missing-number) |
+| [0496-next-greater-element-i](https://github.com/KalyanOntipuli/DSA/tree/master/0496-next-greater-element-i) |
 | [0704-binary-search](https://github.com/KalyanOntipuli/DSA/tree/master/0704-binary-search) |
 | [0724-find-pivot-index](https://github.com/KalyanOntipuli/DSA/tree/master/0724-find-pivot-index) |
 ## Divide and Conquer
@@ -112,8 +114,13 @@
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/KalyanOntipuli/DSA/tree/master/0020-valid-parentheses) |
+| [0496-next-greater-element-i](https://github.com/KalyanOntipuli/DSA/tree/master/0496-next-greater-element-i) |
 ## Bracket Sequences
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/KalyanOntipuli/DSA/tree/master/0020-valid-parentheses) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0496-next-greater-element-i](https://github.com/KalyanOntipuli/DSA/tree/master/0496-next-greater-element-i) |
 <!---LeetCode Topics End-->
