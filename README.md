@@ -21,6 +21,7 @@
 | [0680-valid-palindrome-ii](https://github.com/KalyanOntipuli/DSA/tree/master/0680-valid-palindrome-ii) |
 | [0844-backspace-string-compare](https://github.com/KalyanOntipuli/DSA/tree/master/0844-backspace-string-compare) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/KalyanOntipuli/DSA/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
+| [1544-make-the-string-great](https://github.com/KalyanOntipuli/DSA/tree/master/1544-make-the-string-great) |
 ## Sliding Window
 |  |
 | ------- |
@@ -120,6 +121,7 @@
 | [0496-next-greater-element-i](https://github.com/KalyanOntipuli/DSA/tree/master/0496-next-greater-element-i) |
 | [0844-backspace-string-compare](https://github.com/KalyanOntipuli/DSA/tree/master/0844-backspace-string-compare) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/KalyanOntipuli/DSA/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
+| [1544-make-the-string-great](https://github.com/KalyanOntipuli/DSA/tree/master/1544-make-the-string-great) |
 ## Bracket Sequences
 |  |
 | ------- |
