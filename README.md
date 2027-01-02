@@ -88,6 +88,7 @@
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/KalyanOntipuli/DSA/tree/master/0005-longest-palindromic-substring) |
+| [0070-climbing-stairs](https://github.com/KalyanOntipuli/DSA/tree/master/0070-climbing-stairs) |
 | [0509-fibonacci-number](https://github.com/KalyanOntipuli/DSA/tree/master/0509-fibonacci-number) |
 | [0647-palindromic-substrings](https://github.com/KalyanOntipuli/DSA/tree/master/0647-palindromic-substrings) |
 ## Manacher
@@ -98,6 +99,7 @@
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/KalyanOntipuli/DSA/tree/master/0069-sqrtx) |
+| [0070-climbing-stairs](https://github.com/KalyanOntipuli/DSA/tree/master/0070-climbing-stairs) |
 | [0189-rotate-array](https://github.com/KalyanOntipuli/DSA/tree/master/0189-rotate-array) |
 | [0231-power-of-two](https://github.com/KalyanOntipuli/DSA/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/KalyanOntipuli/DSA/tree/master/0268-missing-number) |
@@ -149,5 +151,6 @@
 ## Memoization
 |  |
 | ------- |
+| [0070-climbing-stairs](https://github.com/KalyanOntipuli/DSA/tree/master/0070-climbing-stairs) |
 | [0509-fibonacci-number](https://github.com/KalyanOntipuli/DSA/tree/master/0509-fibonacci-number) |
 <!---LeetCode Topics End-->
